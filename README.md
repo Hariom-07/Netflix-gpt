@@ -80,4 +80,4 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 # Project Setup
-- Before starting the project please add .env file and add TMDB and OPENAI KEY into it.
+- Before starting the project please add .env file and add TMDB and OPENAI KEY into it...
